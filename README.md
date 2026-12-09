@@ -4,9 +4,9 @@ Single-page portfolio site, live at [yevsel.com](https://yevsel.com).
 
 ## Stack
 
-Plain HTML + CSS in one file (`index.html`) — no build step. Swiss Grid / museum direction: a strict 12-column grid, one typeface pair (Inter Tight + Inter, loaded from Google Fonts with a Helvetica fallback), hairline rules, generous whitespace, and a single signal red. Smooth in-page anchor scrolling and restrained hover transitions only.
+Plain HTML + CSS in one file (`index.html`), no build step. The design follows Apple keynote "bento" slides: a black ground (light mode available), rounded tiles in a 4-column grid that drops to 2 columns on tablets and 1 on phones, the system SF Pro font with Inter as fallback, gradient stat numbers and two-tone headlines. Core competencies lead with backend engineering.
 
-Two small inline scripts add progressive enhancement: a light/dark theme toggle and scroll-reveal animations. No framework, no bundler.
+Small inline scripts add the light/dark toggle, a live Accra clock, nav scroll-spy, the YouTube cards and the GitHub graph. No framework, no bundler.
 
 ## Structure
 
@@ -24,7 +24,7 @@ Two small inline scripts add progressive enhancement: a light/dark theme toggle 
 
 ## Content
 
-Sections: Summary, YouTube, Core Competencies, Technical Stack, Professional Experience, Education, Projects, GitHub Activity, Contact. Content is sourced from the résumé (kept locally, gitignored) — update `index.html` directly to reflect résumé changes.
+Sections: Hero bento (intro, Roward, key figures, backend stack, Accra clock), Skills, Experience, Projects, Activity (GitHub, YouTube, certificate), Contact.
 
 ## YouTube videos
 
