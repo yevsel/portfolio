@@ -1250,7 +1250,9 @@
             governance) with solid, scalable software engineering in Python,
             TypeScript, React, and Node.js. I thrive on taking complex,
             ambiguous technical challenges and turning them into clean,
-            high-performing products that make a real impact.
+            high-performing products that make a real impact. I'm currently building
+            <a href="https://roward.app" target="_blank" rel="noopener">Roward</a>,
+            an AI assistant that answers a business's customers 24/7.
           </p>
         </div>
       </section>
@@ -1716,6 +1718,51 @@
           <div class="section-head" data-reveal="head">
             <span class="num mono">07</span>
             <h2>Projects</h2>
+          </div>
+          <div class="job" data-reveal="up">
+            <div class="job-head">
+              <h3>Roward</h3>
+              <a
+                class="link-cta mono"
+                href="https://roward.app"
+                target="_blank"
+                rel="noopener"
+                >Visit →</a
+              >
+            </div>
+            <div class="job-company">
+              LangGraph, RAG, pgvector, FastAPI, RabbitMQ, React, Docker
+            </div>
+            <div class="project">
+              <ul>
+                <li>
+                  Founded and launched Roward, an AI customer-support product
+                  for Ghanaian businesses: a business connects a Telegram bot,
+                  adds its website or online shop, price list and documents,
+                  and the assistant answers customers day and night.
+                </li>
+                <li>
+                  Built the answering pipeline in LangGraph with retrieval
+                  over each business's own content (pgvector), so replies stay
+                  grounded in what the owner taught it.
+                </li>
+                <li>
+                  Designed an async, queue-based backend (FastAPI, RabbitMQ
+                  workers, Redis) that takes customer requests and alerts the
+                  owner by email and SMS without slowing replies.
+                </li>
+                <li>
+                  Added prepaid reply bundles with Paystack, an admin console to
+                  invite, top up, pause or delete businesses, and rate-limited
+                  sign-in.
+                </li>
+                <li>
+                  Run it on my own server with Docker and automatic HTTPS,
+                  nightly backups, and a GitHub Actions pipeline that tests,
+                  deploys and rolls back automatically if an update fails.
+                </li>
+              </ul>
+            </div>
           </div>
           <div class="job" data-reveal="up">
             <div class="job-head">
